@@ -4,7 +4,9 @@ CyberSieve is a full-stack cybersecurity web application for file threat scannin
 
 ## 🌐 Live Project
 
-[View the live web application](https://cybersieve-se.vercel.app/)
+[View the live web application](https://se-cybercieve.vercel.app/)
+
+[View the live API docs](https://cybersieve-api-hoop.fly.dev/docs)
 
 ## 🎞️ Project Presentation
 

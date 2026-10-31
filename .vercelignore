@@ -1,0 +1,8 @@
+# Only upload the frontend (project Root Directory = frontend)
+/*
+!/frontend
+frontend/node_modules
+frontend/dist
+frontend/.vercel
+**/.env
+**/.env.*

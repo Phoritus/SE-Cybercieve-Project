@@ -12,7 +12,8 @@ app = FastAPI()
 
 origins = [
     "http://localhost:5173",
-    "https://cybersieve-se.vercel.app"
+    "https://cybersieve-se.vercel.app",
+    "https://se-cybercieve.vercel.app"
 ]
 
 app.add_middleware(

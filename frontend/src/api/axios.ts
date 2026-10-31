@@ -2,9 +2,9 @@ import axios from 'axios';
 import { supabase } from '@/src/api/supabaseClient';
 
 const api = axios.create({
-  // https://cybersieve-api.fly.dev/api
+  // https://cybersieve-api-hoop.fly.dev/api
   // http://127.0.0.1:8000/api
-  baseURL: 'https://cybersieve-api.fly.dev/api',
+  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://cybersieve-api-hoop.fly.dev/api',
   headers: {
     'Content-Type': 'application/json',
   },
